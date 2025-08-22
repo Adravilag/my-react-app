@@ -1,0 +1,62 @@
+import { useUsers } from "@/services/api/users";
+import LoadingSpinner from "@/components/ui/LoadingSpinner/LoadingSpinner";
+
+export function UserList() {
+  const { data, isLoading, isError, refetch } = useUsers();
+  const users = data?.data ?? [];
+
+  if (isLoading) {
+    return (
+      <div className="py-8 flex justify-center">
+        <LoadingSpinner label="Cargando usuarios..." />
+      </div>
+    );
+  }
+
+  if (isError) {
+    return (
+      <div role="alert" className="p-4 border rounded-md text-red-700 bg-red-50">
+        <p>No se pudieron cargar los usuarios.</p>
+        <button className="mt-2 underline" onClick={() => refetch()}>
+          Reintentar
+        </button>
+      </div>
+    );
+  }
+
+  if (users.length === 0) {
+    return <p className="text-gray-600">No hay usuarios.</p>;
+  }
+
+  return (
+    <div className="overflow-x-auto">
+      <table className="min-w-full border divide-y divide-gray-200">
+        <thead className="bg-gray-50">
+          <tr>
+            <th className="px-3 py-2 text-left text-sm font-semibold text-gray-700">Nombre</th>
+            <th className="px-3 py-2 text-left text-sm font-semibold text-gray-700">Email</th>
+            <th className="px-3 py-2 text-left text-sm font-semibold text-gray-700">Rol</th>
+            <th className="px-3 py-2 text-left text-sm font-semibold text-gray-700">Estado</th>
+          </tr>
+        </thead>
+        <tbody className="bg-white divide-y divide-gray-100">
+          {users.map((u) => (
+            <tr key={u.id}>
+              <td className="px-3 py-2">{u.name}</td>
+              <td className="px-3 py-2">{u.email}</td>
+              <td className="px-3 py-2 capitalize">{u.role}</td>
+              <td className="px-3 py-2">
+                {u.isActive ? (
+                  <span className="inline-flex items-center rounded px-2 py-0.5 text-xs bg-green-100 text-green-800">Activo</span>
+                ) : (
+                  <span className="inline-flex items-center rounded px-2 py-0.5 text-xs bg-gray-100 text-gray-700">Inactivo</span>
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+export default UserList;

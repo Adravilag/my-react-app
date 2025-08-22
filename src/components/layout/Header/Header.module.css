@@ -1,0 +1,85 @@
+/* ===== Header.module.css (Estilo Materialista Refinado) ===== */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: var(--shadow-md), var(--shadow-lg);
+  background-color: var(--glass-bg-dark);
+  border-bottom: 1px solid var(--color-border-dark);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  padding-block: var(--spacing-sm, 0.75rem);
+  padding-inline: max(var(--spacing-md, 1rem), env(safe-area-inset-left));
+}
+
+.inner {
+  max-width: min(1120px, 92vw);
+  margin-inline: auto;
+  padding-inline: var(--spacing-md, 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.left,
+.right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 2.5rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.125rem, 1.2vw + 1rem, 1.6rem);
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  line-height: 1.1;
+  text-shadow:
+    0 0 8px rgba(var(--glow-main-blue), 0.3),
+    0 0 1px rgba(var(--glow-main-blue), 0.1);
+  background: linear-gradient(90deg, #d3e1ff 0%, #f0f2ff 40%, #d8e0ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-wrap: balance;
+}
+
+@media (max-width: 640px) {
+  .inner { gap: 0.5rem; }
+  .left, .right { min-width: 2rem; }
+  .title { font-size: clamp(1.05rem, 3.8vw, 1.35rem); }
+}
+
+@media (prefers-color-scheme: light) {
+  .header {
+    background: var(--glass-bg-light);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.08), 0 10px 40px -10px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid var(--color-border-dark);
+  }
+  .title {
+    background: linear-gradient(90deg, #22252a 0%, #30353c 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+  }
+}
+
+.header :is(a, button, [role="button"], [tabindex]) { outline: none; }
+.header :is(a, button, [role="button"], [tabindex]):focus-visible {
+  box-shadow:
+    0 0 0 3px rgba(var(--glow-main-blue), 0.45),
+    0 0 0 6px rgba(var(--glow-main-blue), 0.15);
+  border-radius: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    transition: none;
+  }
+}

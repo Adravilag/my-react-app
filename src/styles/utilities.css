@@ -1,0 +1,58 @@
+/* ===== utilities.css (Sin cambios, ya optimizado) ===== */
+
+.flex {
+  display: flex;
+  gap: var(--spacing-md);
+}
+.grid {
+  display: grid;
+  gap: var(--spacing-md);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  padding-inline: var(--spacing-md);
+  margin-inline: auto;
+}
+
+/* Fade-in genérico */
+.fade-in {
+  animation: fadeIn var(--duration-normal) var(--ease-out);
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Respeta accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    animation: none;
+  }
+}
+
+/* Si necesitas preparar una animación pesada, añade una clase temporal */
+.will-transform {
+  will-change: transform, opacity;
+  animation: fadeIn var(--duration-normal) var(--ease-out);
+}
+
+/* Quita esta clase al terminar (via JS en transitionend/animationend) */
+
+@media (min-width: 640px) {
+  .container { max-width: 640px; }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+    padding-inline: var(--spacing-lg);
+  }
+}
