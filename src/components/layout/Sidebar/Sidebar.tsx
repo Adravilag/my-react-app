@@ -4,10 +4,10 @@ import styles from "./Sidebar.module.css";
 // 1. Define tus enlaces de navegación como un array de objetos.
 const navLinks = [
   { to: "/", label: "Inicio", end: true },
+  { to: "/ai-demo", label: "🤖 AI Demo", end: false },
   { to: "/about", label: "About", end: false },
-  // Cuando necesites más, simplemente añádelos aquí:
-  // { to: "/dashboard", label: "Dashboard", end: false },
-  // { to: "/users", label: "Usuarios", end: false },
+  { to: "/users", label: "Usuarios", end: false },
+  { to: "/users/virtualized", label: "Usuarios (Virtualized)", end: false },
 ];
 
 export default function Sidebar() {

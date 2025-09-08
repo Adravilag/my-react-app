@@ -1,4 +1,5 @@
-import { lazy, Suspense, type PropsWithChildren } from "react";
+import { lazy, Suspense } from "react";
+import type { PropsWithChildren } from "react"; // solo tipo
 import { QueryClientProvider } from "@tanstack/react-query";
 import { queryClient as defaultClient } from "@services/react-query/queryClient";
 

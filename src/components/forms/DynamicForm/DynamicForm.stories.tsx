@@ -1,6 +1,5 @@
 // src/components/forms/DynamicSkillsForm.stories.tsx
 import type { Meta, StoryObj } from '@storybook/react';
-import React from 'react';
 import { DynamicSkillsForm } from './DynamicForm';
 
 const meta: Meta<typeof DynamicSkillsForm> = {

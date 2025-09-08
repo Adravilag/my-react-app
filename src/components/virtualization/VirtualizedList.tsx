@@ -46,7 +46,7 @@ export function VirtualizedList<T>({
       style={{
         height: containerHeight,
         overflow: 'auto',
-        contain: 'strict', // 👈 optimiza el rendering del contenedor
+        contain: 'strict',
         ...style,
       }}
     >

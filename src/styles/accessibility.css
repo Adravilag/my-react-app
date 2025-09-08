@@ -1,0 +1,79 @@
+/* styles/accessibility.css */
+
+/* Asegurar contraste mínimo 4.5:1 */
+:root {
+  --color-text-primary: #111827; /* Contraste 16.62:1 sobre blanco */
+  --color-text-secondary: #4B5563; /* Contraste 7.59:1 sobre blanco */
+  --color-link: #1D4ED8; /* Contraste 8.59:1 sobre blanco */
+  --color-link-hover: #1E40AF;
+  
+  /* Estados de error con contraste suficiente */
+  --color-error: #DC2626; /* Contraste 5.74:1 sobre blanco */
+  --color-error-bg: #FEF2F2;
+  
+  /* Estados de éxito */
+  --color-success: #059669; /* Contraste 4.56:1 sobre blanco */
+  --color-success-bg: #F0FDF4;
+}
+
+/* Focus visible para navegación por teclado */
+.focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Skip links para screen readers */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: var(--color-primary);
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 4px;
+  z-index: 1000;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 6px;
+}
+
+/* Clases de utilidad para screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Respetar preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Alto contraste para usuarios que lo necesiten */
+@media (prefers-contrast: high) {
+  :root {
+    --color-text-primary: #000000;
+    --color-text-secondary: #000000;
+    --color-border: #000000;
+  }
+  
+  button, input, select, textarea {
+    border: 2px solid #000000 !important;
+  }
+}

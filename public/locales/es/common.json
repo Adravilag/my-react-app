@@ -1,0 +1,56 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "users": "Usuarios",
+    "settings": "Configuración",
+    "logout": "Cerrar sesión"
+  },
+  "actions": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "export": "Exportar"
+  },
+  "status": {
+    "loading": "Cargando...",
+    "error": "Ha ocurrido un error",
+    "success": "Operación exitosa",
+    "noData": "No hay datos disponibles"
+  },
+  "validation": {
+    "required": "Este campo es requerido",
+    "email": "Email inválido",
+    "minLength": "Mínimo count caracteres",
+    "maxLength": "Máximo count caracteres",
+    "passwordMatch": "Las contraseñas no coinciden"
+  },
+  "plurals": {
+    "item": "count elemento",
+    "item_other": "count elementos",
+    "user": "count usuario",
+    "user_other": "count usuarios",
+    "day": "hace count día",
+    "day_other": "hace count días"
+  },
+  "time": {
+    "now": "ahora",
+    "minute_one": "hace un minuto",
+    "minute_other": "hace count minutos",
+    "hour_one": "hace una hora", 
+    "hour_other": "hace count horas",
+    "day_one": "ayer",
+    "day_other": "hace count días"
+  },
+  "confirmation": {
+    "delete": {
+      "title": "Confirmar eliminación",
+      "message": "¿Estás seguro de que quieres eliminar <strong>name</strong>?",
+      "action": "Sí, eliminar"
+    }
+  }
+}

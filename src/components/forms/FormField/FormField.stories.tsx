@@ -1,6 +1,6 @@
 // src/components/forms/FormField.stories.tsx
 import type { Meta, StoryObj } from '@storybook/react';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { FormField } from './FormField';
 
 const meta: Meta<typeof FormField> = {

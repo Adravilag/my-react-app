@@ -1,0 +1,70 @@
+{
+  "title": "Gestión de usuarios",
+  "subtitle": "Administra los usuarios de tu aplicación",
+  "table": {
+    "headers": {
+      "name": "Nombre",
+      "email": "Email",
+      "role": "Rol",
+      "status": "Estado",
+      "lastLogin": "Último acceso",
+      "actions": "Acciones"
+    },
+    "empty": "No se encontraron usuarios",
+    "loading": "Cargando usuarios..."
+  },
+  "form": {
+    "title": {
+      "create": "Crear nuevo usuario",
+      "edit": "Editar usuario"
+    },
+    "fields": {
+      "firstName": {
+        "label": "Nombre",
+        "placeholder": "Ingresa el nombre"
+      },
+      "lastName": {
+        "label": "Apellido", 
+        "placeholder": "Ingresa el apellido"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "usuario@ejemplo.com"
+      },
+      "role": {
+        "label": "Rol",
+        "options": {
+          "admin": "Administrador",
+          "user": "Usuario",
+          "moderator": "Moderador"
+        }
+      }
+    },
+    "validation": {
+      "firstName": {
+        "required": "El nombre es requerido",
+        "minLength": "El nombre debe tener al menos count caracteres"
+      },
+      "email": {
+        "required": "El email es requerido",
+        "invalid": "El email no es válido"
+      }
+    }
+  },
+  "messages": {
+    "created": "Usuario name creado exitosamente",
+    "updated": "Usuario name actualizado exitosamente", 
+    "deleted": "Usuario name eliminado exitosamente",
+    "error": {
+      "create": "Error al crear el usuario",
+      "update": "Error al actualizar el usuario",
+      "delete": "Error al eliminar el usuario",
+      "fetch": "Error al cargar los usuarios"
+    }
+  },
+  "stats": {
+    "total": "Total de usuarios: count, number",
+    "active": "count {count, plural, =1 {usuario activo} other {usuarios activos}}",
+    "lastUpdated": "Actualizado date, dateTime"
+  }
+}

@@ -37,7 +37,7 @@ it("aplica className y style al contenedor del spinner", () => {
   // expect(getComputedStyle(status).color).toBe("rgb(102, 51, 153)");
 });
   it("fullScreen: renderiza overlay a pantalla completa y centra el spinner", () => {
-    const { container } = render(<LoadingSpinner fullScreen />);
+    render(<LoadingSpinner fullScreen />);
     const status = screen.getByRole("status");
     const overlay = status.parentElement as HTMLElement;
     expect(overlay).toBeTruthy();

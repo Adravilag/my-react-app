@@ -37,7 +37,8 @@
       "@styles/*": ["src/styles/*"],
       "@utils/*": ["src/utils/*"],
       "@types/*": ["src/types/*"],
-      "@assets/*": ["src/assets/*"]
+      "@assets/*": ["src/assets/*"],
+      "@locales/*": ["public/locales/*"]
     },
     "types": ["vite/client"]
   },

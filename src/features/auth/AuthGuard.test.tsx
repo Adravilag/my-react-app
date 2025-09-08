@@ -1,5 +1,4 @@
 // src/features/auth/AuthGuard.test.tsx
-import React from 'react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import {
   RouterProvider,

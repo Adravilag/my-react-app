@@ -79,7 +79,7 @@ function makeRouter(initialEntries: string[]) {
 // --- Decorador para inyectar el RouterProvider ---
 const withRouter =
   (initialPath = '/') =>
-  (Story: React.ComponentType) => {
+  (_Story: React.ComponentType) => {
     const router = makeRouter([initialPath]);
     return (
       <div style={{ minHeight: '100vh' }}>
